@@ -1,0 +1,54 @@
+.main-container {
+  margin: 0;
+  padding: 0;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: antiquewhite;
+  margin: 10px;
+  padding: 10px;
+}
+
+.options .btn {
+  margin: 10px;
+}
+.body-container{
+    display: grid;
+    grid-template-columns:repeat(6,1fr);
+    gap: 25px;
+   
+}
+.card {
+  width: 150px;
+  height: 230px;
+  border: 1px solid red;
+  margin: 30px;
+}
+.img-c {
+  width: 150px;
+  height: 100%;
+}
+.img {
+  width: 150px;
+  height: 60%;
+  object-fit: fill;
+  object-position: center;
+}
+ .title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+  font-size: 20px;
+}
+ .Category,
+.Year {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 6px;
+  font-size: small;
+  font-weight: bold;
+}
